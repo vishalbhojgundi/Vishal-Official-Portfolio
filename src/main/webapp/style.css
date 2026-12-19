@@ -1391,3 +1391,196 @@ button:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* ==========================================
+   PREMIUM MULTI-COLOR PORTFOLIO BACKGROUND
+   ========================================== */
+
+:root {
+    --background: #f4f6ff;
+    --blue: #5265e9;
+    --blue-dark: #3949c7;
+    --blue-light: #edf0ff;
+}
+
+/* Main website background */
+
+body {
+    background: #f4f6ff;
+}
+
+/* Navigation */
+
+.header {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(82, 101, 233, 0.12);
+}
+
+/* Hero section */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -30px;
+    right: -5%;
+    width: 420px;
+    height: 420px;
+    background: radial-gradient(
+        circle,
+        rgba(125, 105, 255, 0.18),
+        rgba(82, 101, 233, 0.07),
+        transparent 70%
+    );
+    filter: blur(15px);
+    pointer-events: none;
+}
+
+/* About and skills */
+
+#about,
+#skills {
+    background: linear-gradient(
+        135deg,
+        #eef3ff 0%,
+        #f7f5ff 50%,
+        #edf5ff 100%
+    );
+}
+
+/* Featured projects */
+
+#projects {
+    background: linear-gradient(
+        135deg,
+        #f4f0ff 0%,
+        #eef1ff 50%,
+        #f5f0ff 100%
+    );
+}
+
+/* Project cards */
+
+.project-card {
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(125, 105, 255, 0.15);
+    box-shadow: 0 12px 35px rgba(72, 66, 145, 0.07);
+    backdrop-filter: blur(10px);
+}
+
+.project-card:hover {
+    border-color: #9182ff;
+    box-shadow: 0 22px 45px rgba(82, 101, 233, 0.15);
+}
+
+/* Skills cards */
+
+.skill-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(82, 101, 233, 0.12);
+}
+
+/* Experience and education */
+
+#experience,
+#education {
+    background: linear-gradient(
+        135deg,
+        #eaf8f5 0%,
+        #f0f8ff 55%,
+        #edf5ff 100%
+    );
+}
+
+/* Articles */
+
+#articles {
+    background: linear-gradient(
+        135deg,
+        #fff7ef,
+        #fff3f7,
+        #f5f0ff
+    );
+}
+
+/* Contact */
+
+.contact-section {
+    background: linear-gradient(
+        120deg,
+        #101d35,
+        #30245f,
+        #354db4,
+        #101d35
+    );
+    background-size: 300% 300%;
+    animation: gradientMove 12s ease infinite;
+}
+
+/* Footer */
+
+.footer {
+    background: linear-gradient(
+        135deg,
+        #091426,
+        #172444,
+        #101d35
+    );
+}
+
+/* Common cards */
+
+.card,
+.intro-card,
+.sidebar-card,
+.article-card,
+.experience-card,
+.certificate-card {
+    border: 1px solid rgba(82, 101, 233, 0.10);
+}
+
+/* Buttons */
+
+.button-primary {
+    background: linear-gradient(
+        120deg,
+        #5265e9,
+        #8155e8,
+        #5265e9
+    );
+    background-size: 200% 200%;
+}
+
+.button-primary:hover {
+    background-position: right center;
+}
+
+/* Smooth background transition */
+
+.section {
+    transition: background 0.4s ease;
+}
+
+/* Mobile background adjustments */
+
+@media (max-width: 760px) {
+    .hero::before {
+        width: 230px;
+        height: 230px;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #experience,
+    #education,
+    #articles {
+        background-attachment: scroll;
+    }
+}
